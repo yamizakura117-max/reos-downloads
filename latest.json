@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.89",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.89/REOS-Windows-2026.11.30.89.zip",
-  "size": 156547290,
-  "sha256": "58c4fdc1de220d73024264eb698f1d4f27c8cdee7e2038309738e171ed83f7d5",
-  "notes": "REOS 2026.11.30.89\n・『REOS（レオス）』世界観・全21キャラクター設定資料集（ストーリー・詳細データ・相関関係・ビジュアル＆演出ノート）のゲーム内閲覧機能を追加\n・ワールドコンセプトアート（5大国家と中央アリーナ）をメニュー・選択画面・資料集の背景としてうっすら表示\n"
+  "version": "2026.11.30.90",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.90/REOS-Windows-2026.11.30.90.zip",
+  "size": 163989469,
+  "sha256": "2a79532c8d881fa3880f3522ef57bad0f944b56f10e5a057e8388160037b1e4e",
+  "notes": "設定資料集の文字切れ修正、起動時イントロ動画（スキップ・再視聴対応）、3Dロビー／キャラ選択／試合中の登場モーション・全21キャラ固有待機ポーズ・6種エモート＆表情オーバーレイを追加しました。\n"
 }
