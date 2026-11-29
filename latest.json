@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.91",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.91/REOS-Windows-2026.11.30.91.zip",
-  "size": 163991753,
-  "sha256": "42a63524a327539210844d34876d0596e7f2083fbd1f6b012237401c45444f94",
-  "notes": "壁系スキルのゴールバリア上・壁際設置修正、ガンマ渦ビジュアル＆吸い込み物理修正、デルタ/イータ/レン/ディア/ヴェラのバランス＆演出調整、全キャラ技別3Dアニメーション強化を反映しました。\n"
+  "version": "2026.11.30.92",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.92/REOS-Windows-2026.11.30.92.zip",
+  "size": 163991756,
+  "sha256": "faf5d271459a7e15772880d397d38e9142788d94ad4f580342424df5d632c213",
+  "notes": "シグマ（戦車形態）の通常攻撃の範囲・表示を少し縮小しました。\n"
 }
