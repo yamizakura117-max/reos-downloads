@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.96",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.96/REOS-Windows-2026.11.30.96.zip",
-  "size": 163994974,
-  "sha256": "be7e7646976c154d211d09377da0a75193609663cfe2f41e598db0c9680c367c",
-  "notes": "マウスホイールによる試合中カメラズーム対応、ZZZ風アニメトゥーン＆リムライトシェーダー（StrikerSurface / ToonCharacter）、新ステージ3種（エーテン・シティ / アルカディア天空闘技場 / ミズホ・桜の社）を追加しました。\n"
+  "version": "2026.11.30.97",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.97/REOS-Windows-2026.11.30.97.zip",
+  "size": 163995031,
+  "sha256": "6b79f13a477639b0ebbbabcdbf0b3630f91d678d51db3f9df14fe3b479766b4f",
+  "notes": "ガンマ渦破裂時のコア威力を1800（18.0）へ引き上げ、ゼータ吸引キャッチの投げ速度にコア威力上昇が乗るように修正しました。\n"
 }
