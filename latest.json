@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.97",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.97/REOS-Windows-2026.11.30.97.zip",
-  "size": 163995031,
-  "sha256": "6b79f13a477639b0ebbbabcdbf0b3630f91d678d51db3f9df14fe3b479766b4f",
-  "notes": "ガンマ渦破裂時のコア威力を1800（18.0）へ引き上げ、ゼータ吸引キャッチの投げ速度にコア威力上昇が乗るように修正しました。\n"
+  "version": "2026.11.30.98",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.98/REOS-Windows-2026.11.30.98.zip",
+  "size": 163995720,
+  "sha256": "a463c9a3ee4be395080ddcbe8980d4d240acabea87a41638209112ca93890878",
+  "notes": "カメラズーム速度の高速化＆設定画面への「カメラズーム速度」追加、パーティーロビー3Dエモートのメンバー間共有同期、通常・ランク404時の案内改善を行いました。\n"
 }
