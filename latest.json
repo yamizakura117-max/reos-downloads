@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.98",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.98/REOS-Windows-2026.11.30.98.zip",
-  "size": 163995720,
-  "sha256": "a463c9a3ee4be395080ddcbe8980d4d240acabea87a41638209112ca93890878",
-  "notes": "カメラズーム速度の高速化＆設定画面への「カメラズーム速度」追加、パーティーロビー3Dエモートのメンバー間共有同期、通常・ランク404時の案内改善を行いました。\n"
+  "version": "2026.11.30.99",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.99/REOS-Windows-2026.11.30.99.zip",
+  "size": 163995872,
+  "sha256": "ba1a12020197f4fab608ef5f66507bb36234f6920b1f3df65a6e21005688c25b",
+  "notes": "イオタ花のキャッチ範囲拡大＆時間0.2秒短縮、朽刃の風100波動をメイン移動＆サブ後メイン1秒CD短縮、ガンマ渦吸引力強化、カッパサブ/メインCD入替＆フック高速化、練習モード3・2・1撤廃＆参加者のみ1v1化、ミミのUI向き修正＆ペット通常攻撃削除を行いました。\n"
 }
