@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.95",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.95/REOS-Windows-2026.11.30.95.zip",
-  "size": 163992751,
-  "sha256": "10a6ef52ea13405a63538539cb95550997bbe0bab7f00bb5bc03148547863ed8",
-  "notes": "エネルギーバーストの青玉持続時間を0.85秒に延長し、発動時に周囲の敵へダメージとノックバックを与えるように変更しました。\n"
+  "version": "2026.11.30.96",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.96/REOS-Windows-2026.11.30.96.zip",
+  "size": 163994974,
+  "sha256": "be7e7646976c154d211d09377da0a75193609663cfe2f41e598db0c9680c367c",
+  "notes": "マウスホイールによる試合中カメラズーム対応、ZZZ風アニメトゥーン＆リムライトシェーダー（StrikerSurface / ToonCharacter）、新ステージ3種（エーテン・シティ / アルカディア天空闘技場 / ミズホ・桜の社）を追加しました。\n"
 }
