@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.92",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.92/REOS-Windows-2026.11.30.92.zip",
-  "size": 163991756,
-  "sha256": "faf5d271459a7e15772880d397d38e9142788d94ad4f580342424df5d632c213",
-  "notes": "シグマ（戦車形態）の通常攻撃の範囲・表示を少し縮小しました。\n"
+  "version": "2026.11.30.93",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.93/REOS-Windows-2026.11.30.93.zip",
+  "size": 163992189,
+  "sha256": "9902cd522482734cbbec477ce645fad501af1b6e977e3236235d6d1bb42c78a3",
+  "notes": "ガンマのブーメラン演出刷新＆飛距離短縮、渦の小型化＆吸引力微増、シータのヒールフィールド＆味方ヒール演出強化、イオタの青い花のヒール＆破裂演出追加、レン＆シグマ（機銃）のレンジ短縮、シーの前方パンチポイント演出追加、ヴェラの跳躍をブリンク扱い化＆飛距離延長を行いました。\n"
 }
