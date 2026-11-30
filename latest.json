@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.99",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.99/REOS-Windows-2026.11.30.99.zip",
-  "size": 163995872,
-  "sha256": "ba1a12020197f4fab608ef5f66507bb36234f6920b1f3df65a6e21005688c25b",
-  "notes": "イオタ花のキャッチ範囲拡大＆時間0.2秒短縮、朽刃の風100波動をメイン移動＆サブ後メイン1秒CD短縮、ガンマ渦吸引力強化、カッパサブ/メインCD入替＆フック高速化、練習モード3・2・1撤廃＆参加者のみ1v1化、ミミのUI向き修正＆ペット通常攻撃削除を行いました。\n"
+  "version": "2026.11.30.100",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.100/REOS-Windows-2026.11.30.100.zip",
+  "size": 163996442,
+  "sha256": "b4ce33b141282e040e2281822f00c4bafc245dfb1c30b0f6a44c4d634d54313d",
+  "notes": "全キャラクターの通常アタック（ストライク）サイズを共通値（75f / 到達半径1.25m）へ統一（戦車モードのシグマのみ従来の矩形判定を維持）\n"
 }
