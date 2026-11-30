@@ -1,7 +1,7 @@
 {
-  "version": "2026.11.30.94",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.94/REOS-Windows-2026.11.30.94.zip",
-  "size": 163992637,
-  "sha256": "0a929a0eed1fbbb333e35d6503d74ca0ef51e08f0d7de8b000986334b85c04f9",
-  "notes": "全27種類の覚醒アイコンをキャラ絵なしの独自シンボルアイコンに統一し、ボール打球威力上昇『コアスマッシュ』と吹っ飛ばし威力上昇『ヘビーインパクト』の2覚醒を追加しました。\n"
+  "version": "2026.11.30.95",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.11.30.95/REOS-Windows-2026.11.30.95.zip",
+  "size": 163992751,
+  "sha256": "10a6ef52ea13405a63538539cb95550997bbe0bab7f00bb5bc03148547863ed8",
+  "notes": "エネルギーバーストの青玉持続時間を0.85秒に延長し、発動時に周囲の敵へダメージとノックバックを与えるように変更しました。\n"
 }
