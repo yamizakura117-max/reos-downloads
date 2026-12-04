@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.04.103",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.04.103/REOS-Windows-2026.12.04.103.zip",
-  "size": 164066095,
-  "sha256": "5b8a5df909b3aa276e8a5c5d147ff8bc3e2a6dc74b30247d6ea6a87e00b9c70d",
-  "notes": "新しい覚醒「大型設計」を追加：オブジェクト系スキルの設置物が20%大きくなり、ダメージ・打球・吹っ飛ばしが15%アップ\n新しい覚醒「瞬身」を追加：ブリンク系スキルの跳躍・瞬間移動の距離が25%アップ（風渡りと重複）\n覚醒アイコン全29種をカテゴリ別に色分けしたバッジ風デザインへ刷新"
+  "version": "2026.12.04.104",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.04.104/REOS-Windows-2026.12.04.104.zip",
+  "size": 164066222,
+  "sha256": "f6bedb7fd4a405f3c65619a6297b7795661800b1ec60307dcc19af25da51b7d2",
+  "notes": "ラムダのウルト（Shift）をカイのギガブラストと同じスキルに変更（0.25秒溜め、敵や壁に当たると大爆発する高威力の弾、CD24秒）\n朽刃の回転斬り（エアブレード）が、ブレイク状態の敵をこれまでより少し遠くへ吹き飛ばすよう強化（通常の敵は変更なし）\n"
 }
