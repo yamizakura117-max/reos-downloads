@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.106",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.106/REOS-Windows-2026.12.06.106.zip",
-  "size": 164080991,
-  "sha256": "079a7c58cd9d8f60996de2f6b44602d467b5ccb7190c2f19d1315774b7e66c05",
-  "notes": "キャラクターの見た目をアニメ調（原神・スターレイル風）のトゥーン表現に変更しました\n光と影がくっきり分かれ、影は色味を残した柔らかい紫寄りに、輪郭線は衣装の色に合わせた線になりました\n"
+  "version": "2026.12.06.107",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.107/REOS-Windows-2026.12.06.107.zip",
+  "size": 162358976,
+  "sha256": "cafba2b6c10f5ef6a5ebff6fcfe06ec3840e9a2dc52c769ec7bbb1f77c6e28db",
+  "notes": "最初のステージを完全オリジナルの「セレスティア・コート」（白と金の天空コート、クリスタルの塔、雲海の背景）に作り直しました\nコア（ボール）・ゴールの扉・回復オーブもオリジナルのモデルになり、キャラと同じアニメ調のトゥーン表現になりました\nゴールバリアはチーム色に光る六角紋の封印になりました（大きさ・当たり判定は従来どおり）\n"
 }
