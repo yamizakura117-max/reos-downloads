@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.05.105",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.05.105/REOS-Windows-2026.12.05.105.zip",
-  "size": 164081037,
-  "sha256": "4709c33e239c7aadce3f30bfa1a5f98bd386e2e304bb97bc2f50400196990a00",
-  "notes": "アルファのモデルの骨組みを作り直し、ひじ・ひざ・コートの裾が自然に曲がるようにしました\n歩くときに振り出す足のひざが曲がり、コートの先が少し遅れてなびくようになりました\n"
+  "version": "2026.12.06.106",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.106/REOS-Windows-2026.12.06.106.zip",
+  "size": 164080991,
+  "sha256": "079a7c58cd9d8f60996de2f6b44602d467b5ccb7190c2f19d1315774b7e66c05",
+  "notes": "キャラクターの見た目をアニメ調（原神・スターレイル風）のトゥーン表現に変更しました\n光と影がくっきり分かれ、影は色味を残した柔らかい紫寄りに、輪郭線は衣装の色に合わせた線になりました\n"
 }
