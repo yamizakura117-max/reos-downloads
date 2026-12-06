@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.113",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.113/REOS-Windows-2026.12.06.113.zip",
-  "size": 173562000,
-  "sha256": "4aa5cd38cd5172be8bddb3cbb13d882dc880a5ce3723d127cdb422bcad573ab5",
-  "notes": "ゴールバリアを見やすい角丸の板型に作り直しました（模様を減らし、チーム色の塗りとはっきりした縁だけに）\n"
+  "version": "2026.12.06.114",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.114/REOS-Windows-2026.12.06.114.zip",
+  "size": 174424957,
+  "sha256": "f15fda6c557f47303e9e2436bb4591d0eded547bf5a022366b8b6e85c27043d9",
+  "notes": "ステージが8種類になりました（深海ドームは中央の四角い門が出たり沈んだり、オリジン・コートは障害物なしのシンプルなステージ、ゲイル・タービンは両サイドの巨大扇風機が12秒ごとに回って横風を送ります）\nアルカディアの歯車は10秒出て6秒沈みます。コンベアは左向きが青・右向きが赤になります\nステージの斜めの角に重なっていたバーを取り除きました\nコアのトレイルが速いほど長く伸びるようになりました\n"
 }
