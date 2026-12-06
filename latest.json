@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.117",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.117/REOS-Windows-2026.12.06.117.zip",
-  "size": 176061594,
-  "sha256": "5dbea5d1822fbdb01bc29bb9f45133d84122c0d5691cbe3b797ab540eac6debf",
-  "notes": "回復オーブを大きく濃い緑にし、動いているコアがエフェクトに包まれるようにトレイルを太くしました（ロビーBGM（116）の内容も含みます）\n"
+  "version": "2026.12.06.118",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.118/REOS-Windows-2026.12.06.118.zip",
+  "size": 179108228,
+  "sha256": "743abad205237c85df825b65a28b401b668b4a15373b02dcc07304c228fa3214",
+  "notes": "ゴールバリア全面塗りつぶし＆形状統一、ラムダ新スキル（紅影強襲＆亡者の手）、壁越えブリンク／遠距離スキル修正、ステージギミック一斉調整、戦闘BGM追加、カメラズーム制限＆影修正、全22体ストーリー＆27体資料追加\n"
 }
