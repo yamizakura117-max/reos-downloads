@@ -3,5 +3,9 @@
   "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.118/REOS-Windows-2026.12.06.118.zip",
   "size": 179108228,
   "sha256": "743abad205237c85df825b65a28b401b668b4a15373b02dcc07304c228fa3214",
-  "notes": "ゴールバリア全面塗りつぶし＆形状統一、ラムダ新スキル（紅影強襲＆亡者の手）、壁越えブリンク／遠距離スキル修正、ステージギミック一斉調整、戦闘BGM追加、カメラズーム制限＆影修正、全22体ストーリー＆27体資料追加\n"
+  "notes": "ゴールバリア全面塗りつぶし＆形状統一、ラムダ新スキル（紅影強襲＆亡者の手）、壁越えブリンク／遠距離スキル修正、ステージギミック一斉調整、戦闘BGM追加、カメラズーム制限＆影修正、全22体ストーリー＆27体資料追加\n",
+  "launcherVersion": "1.2.0.0",
+  "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
+  "launcherSize": 41984,
+  "launcherSha256": "e756f6d3dac337033d106150e25006f30cd1ecb88b3cfa6ddc3f3ad6ced7a716"
 }
