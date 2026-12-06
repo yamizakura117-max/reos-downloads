@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.112",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.112/REOS-Windows-2026.12.06.112.zip",
-  "size": 173621529,
-  "sha256": "afcbb675b49baa1c941a21ac1ca9f3cf0c256729cb99e96985ddb115064484e2",
-  "notes": "残り5つのステージもBlenderで作り込みました（セレスティアの光のプリズム、アルカディアの噛み合う歯車と時計塔、ミズホの社殿・鳥居・石灯籠・桜、エンバー・フォージの溶鉱炉と坩堝、深海ドームの柱・珊瑚・大貝・クラゲ）\n"
+  "version": "2026.12.06.113",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.113/REOS-Windows-2026.12.06.113.zip",
+  "size": 173562000,
+  "sha256": "4aa5cd38cd5172be8bddb3cbb13d882dc880a5ce3723d127cdb422bcad573ab5",
+  "notes": "ゴールバリアを見やすい角丸の板型に作り直しました（模様を減らし、チーム色の塗りとはっきりした縁だけに）\n"
 }
