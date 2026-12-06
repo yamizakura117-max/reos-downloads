@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.06.115",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.115/REOS-Windows-2026.12.06.115.zip",
-  "size": 174444831,
-  "sha256": "da37ea9d614beaa43431830e13fbf667f2601f322798279917e4ad3e6dfa8dcf",
-  "notes": "ゴールの奥のエリアを、青側は濃い青、赤側は濃い赤で塗り分けました（全ステージ）\n"
+  "version": "2026.12.06.116",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.06.116/REOS-Windows-116.zip",
+  "size": 176061372,
+  "sha256": "67c1c9886f2dab21a042347054b79e5b0432a215e9ea79ad6dee6affa60223db",
+  "notes": "ロビーBGM『Neon Checkpoint』を追加（音量50%、試合中は停止）\n"
 }
