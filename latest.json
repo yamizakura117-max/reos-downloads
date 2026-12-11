@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.12.155",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.12.155/REOS-Windows-2026.12.12.155.zip",
+  "version": "2026.12.12.156",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.12.156/REOS-Windows-2026.12.12.156.zip",
   "size": 253872091,
-  "sha256": "3e7a87f2c31ee8d0594988b1116ce9feecb08779eddc122472ea94929affc0bd",
-  "notes": "REOS Windows 2026.12.12.155\nAdd ElevenLabs character voices (9 cloned voices + Zeta robot FX, select & win lines) (ee7edf3)\n",
+  "sha256": "56fd93144c32afe6877a2e615c60db3e6feba29ddda44bcc304620d9ce8e4ff2",
+  "notes": "REOS Windows 2026.12.12.156\nAdd Unity .meta files for new ElevenLabs voice assets (15a5acf)\n",
   "launcherVersion": "1.2.0.0",
   "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
   "launcherSize": 41984,
