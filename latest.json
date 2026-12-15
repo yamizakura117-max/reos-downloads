@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.16.194",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.16.194/REOS-Windows-2026.12.16.194.zip",
+  "version": "2026.12.16.195",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.16.195/REOS-Windows-2026.12.16.195.zip",
   "size": 549684346,
-  "sha256": "6f5a3f1b63365c4c5af15b15ea31f6b1c3455c1ad974f3a3d7aaf69c4661cd67",
-  "notes": "REOS 2026.12.16.194\n- 四隅の斜め壁の裏に入り込んで、角が直角の判定になる問題を修正\n- キャラアイコンのスタイル追加、KO・ゴール表示\n- イオタ・シータ・カッパ・ラムダのスキル時の気合ボイス\n",
+  "sha256": "30176c9fd77270fcfc93be619748ae374a86a0137b91ae14291a124f11cd53a8",
+  "notes": "REOS Windows 2026.12.16.195\nMerge pull request #91 from elme613/claude/voices-kiai (98e7685)\n",
   "launcherVersion": "1.2.0.0",
   "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
   "launcherSize": 41984,
