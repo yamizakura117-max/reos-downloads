@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.255",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.255/REOS-Windows-2026.12.24.255.zip",
+  "version": "2026.12.24.256",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.256/REOS-Windows-2026.12.24.256.zip",
   "size": 756067499,
-  "sha256": "9046025b167fb4f6183524bcd762cf7b032dcd16968aca7d228feea6b77a2f7c",
-  "notes": "REOS Windows 2026.12.24.255\nMerge pull request #150 from elme613/claude/fix-sigma-tank-and-mg-cancel (6f00f86)\n",
+  "sha256": "54ef9236c486432181707b07cc248216ef001d2816d7aaed61308eab2497b297",
+  "notes": "REOS Windows 2026.12.24.256\nRemove obsolete lowpoly models and preview images from ArtSource (9c72043)\n",
   "launcherVersion": "1.2.0.0",
   "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
   "launcherSize": 41984,
