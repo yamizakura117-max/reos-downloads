@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.258",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.258/REOS-Windows-2026.12.24.258.zip",
+  "version": "2026.12.24.259",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.259/REOS-Windows-2026.12.24.259.zip",
   "size": 756067499,
-  "sha256": "b2de87446ea0e4f195f817cbae04c38b09243d101b5d0701d347517171bc659d",
-  "notes": "REOS Windows 2026.12.24.258\nUpdate Mimi 4-view turnaround PNGs to cel-shaded toon style via Google Flow CLI (f1e8c6c)\n",
+  "sha256": "84fbf7ad3080d2e6a26c88c83d8fb4a79aab349ba5e9dc2ee77b0464bff7c5a8",
+  "notes": "REOS Windows 2026.12.24.259\nClose Mimi mouth in front and side turnaround PNGs (61b4e06)\n",
   "launcherVersion": "1.2.0.0",
   "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
   "launcherSize": 41984,
