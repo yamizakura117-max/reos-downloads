@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.256",
-  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.256/REOS-Windows-2026.12.24.256.zip",
+  "version": "2026.12.24.257",
+  "url": "https://github.com/yamizakura117-max/reos-downloads/releases/download/game-2026.12.24.257/REOS-Windows-2026.12.24.257.zip",
   "size": 756067499,
-  "sha256": "54ef9236c486432181707b07cc248216ef001d2816d7aaed61308eab2497b297",
-  "notes": "REOS Windows 2026.12.24.256\nRemove obsolete lowpoly models and preview images from ArtSource (9c72043)\n",
+  "sha256": "95e33156495259a06507ca2170903bce6e5b30e1a5bccb198dad3696fe053d9b",
+  "notes": "REOS Windows 2026.12.24.257\nConvert ConceptSheets (Astra, Glitch, Nabla, Psi) into 4-view Turnarounds PNGs (57fd076)\n",
   "launcherVersion": "1.2.0.0",
   "launcherUrl": "https://github.com/yamizakura117-max/reos-downloads/releases/download/launcher-v1.2.0/REOSLauncher.exe",
   "launcherSize": 41984,
